@@ -105,3 +105,5 @@ Incorrect values
 ## Notes
 - Default port: `8080` (can be overridden in `application.properties`).
 - The project uses Lombok — make sure that Lombok annotation support is enabled in your IDE.
+
+[roadmap.sh](https://roadmap.sh/projects/unit-converter)
